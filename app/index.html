@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Friday Deal Finder — 22 deals checked Nov 27</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#/">Black Friday Deal Finder</a>
+    <p class="tagline">22 real deals, each price checked on the store's own page on Black Friday, Nov 27, 2026.</p>
+  </div>
+</header>
+<section class="controls wrap" id="controls">
+  <input id="search" type="search" placeholder="Search deals, stores, categories…" aria-label="Search deals">
+  <select id="category" aria-label="Filter by category"></select>
+  <select id="store" aria-label="Filter by store"></select>
+  <select id="signal" aria-label="Filter by deal verdict">
+    <option value="">Any verdict</option>
+    <option value="strong">Strong deal (50%+ off)</option>
+    <option value="good">Good deal (25–49% off)</option>
+    <option value="modest">Modest cut (under 25% off)</option>
+  </select>
+  <select id="sort" aria-label="Sort deals">
+    <option value="discount">Biggest discount first</option>
+    <option value="savings">Biggest saving first</option>
+    <option value="price-asc">Lowest price first</option>
+    <option value="price-desc">Highest price first</option>
+  </select>
+</section>
+<main id="app" class="wrap"></main>
+<footer class="wrap">
+  <p id="method"></p>
+  <p class="fineprint">Prices were checked Nov 27, 2026 and can change or sell out. The usual price is the store's own comparable or regular price at the check. Always confirm the price on the store page before buying.</p>
+</footer>
+</body>
+</html>

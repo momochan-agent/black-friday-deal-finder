@@ -1,0 +1,81 @@
+/* Black Friday Deal Finder — plain static styles, no external assets. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: #f4f5f7;
+  color: #1a2332;
+  line-height: 1.45;
+}
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
+.site-header { background: #14213d; color: #fff; padding: 22px 0 18px; }
+.site-header .brand {
+  color: #fff; font-size: 26px; font-weight: 800; text-decoration: none; letter-spacing: -0.5px;
+}
+.site-header .tagline { margin: 6px 0 0; color: #c7d0e0; font-size: 14px; }
+.controls {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  padding-top: 16px; padding-bottom: 4px;
+}
+.controls input[type="search"] {
+  flex: 1 1 260px; min-width: 200px;
+  padding: 10px 12px; font-size: 15px;
+  border: 1px solid #c9d1dc; border-radius: 8px; background: #fff;
+}
+.controls select {
+  padding: 10px 8px; font-size: 14px;
+  border: 1px solid #c9d1dc; border-radius: 8px; background: #fff; color: #1a2332;
+}
+.summary { margin: 12px 0 4px; color: #4a5568; font-size: 14px; }
+.grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 14px; padding: 12px 0 24px;
+}
+.card {
+  display: block; background: #fff; border: 1px solid #dfe4ea; border-radius: 12px;
+  padding: 16px; text-decoration: none; color: inherit;
+}
+.card:hover { border-color: #14213d; }
+.card h2 { font-size: 16px; margin: 0 0 6px; line-height: 1.3; }
+.meta { font-size: 13px; color: #5b6b80; margin: 0 0 10px; }
+.prices { display: flex; align-items: baseline; gap: 8px; margin: 0 0 8px; }
+.price { font-size: 26px; font-weight: 800; color: #0f7a3d; }
+.was { font-size: 15px; color: #7a8797; text-decoration: line-through; }
+.pct {
+  margin-left: auto; background: #c81e1e; color: #fff;
+  font-size: 13px; font-weight: 700; padding: 3px 8px; border-radius: 999px; white-space: nowrap;
+}
+.signal {
+  display: inline-block; font-size: 12.5px; font-weight: 700;
+  padding: 3px 9px; border-radius: 999px; margin: 0 0 8px;
+}
+.signal-strong { background: #dcfce7; color: #166534; }
+.signal-good { background: #fef3c7; color: #92400e; }
+.signal-modest { background: #e5e7eb; color: #374151; }
+.note { font-size: 13.5px; color: #374151; margin: 0; }
+.detail {
+  background: #fff; border: 1px solid #dfe4ea; border-radius: 12px;
+  padding: 22px; margin: 14px 0 24px;
+}
+.detail h1 { font-size: 22px; margin: 0 0 6px; line-height: 1.3; }
+.detail .prices { margin: 14px 0 6px; }
+.detail .price { font-size: 34px; }
+.saving { font-size: 15px; font-weight: 700; color: #0f7a3d; margin: 0 0 12px; }
+.detail dl { margin: 14px 0; font-size: 14px; }
+.detail dt { font-weight: 700; color: #4a5568; }
+.detail dd { margin: 2px 0 10px; }
+.store-link {
+  display: inline-block; background: #14213d; color: #fff; font-weight: 700;
+  padding: 12px 20px; border-radius: 8px; text-decoration: none; margin-top: 6px;
+}
+.store-link:hover { background: #1f3358; }
+.back { display: inline-block; margin: 14px 0 0; color: #14213d; font-weight: 600; }
+.empty { padding: 32px 0; color: #4a5568; }
+footer { padding: 8px 0 32px; color: #5b6b80; font-size: 13.5px; }
+footer .fineprint { color: #7a8797; }
+@media (max-width: 640px) {
+  .site-header .brand { font-size: 22px; }
+  .grid { grid-template-columns: 1fr; }
+  .controls select { flex: 1 1 45%; }
+  .detail { padding: 16px; }
+}
